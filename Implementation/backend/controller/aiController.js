@@ -49,7 +49,7 @@ Example structure:
 Generate the outline now:`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: prompt,
     });
 
@@ -125,7 +125,7 @@ Format Guidelines:
 Begin writing the chapter content now:`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: prompt,
     });
 
@@ -290,7 +290,7 @@ Your Task:
 Output ONLY the continuation text:`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: prompt,
     });
 
@@ -327,7 +327,7 @@ const generateAvatar = async (req, res) => {
     const base64Data = imageBase64.replace(/^data:image\/\w+;base64,/, "");
 
     const descriptionResponse = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: [
         {
           parts: [
@@ -388,7 +388,7 @@ Return ONLY a valid JSON object like this (no extra text):
 }`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: prompt,
     });
 
@@ -426,7 +426,7 @@ const editAvatar = async (req, res) => {
 
     // Step 1 — Gemini analyzes the avatar and combines with action
     const geminiResponse = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: [
         {
           parts: [
@@ -497,7 +497,7 @@ Return ONLY valid JSON array, no markdown:
 ]`;
 
     const geminiResponse = await ai.models.generateContent({
-      model: "gemini-2.5-flash-lite",
+      model: "gemini-3.5-flash-lite",
       contents: geminiPrompt,
     });
 
